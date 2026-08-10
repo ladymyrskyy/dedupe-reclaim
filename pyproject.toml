@@ -1,0 +1,9 @@
+[project]
+name = 'dedupe-reclaim'
+version = '0.1.0'
+description = 'Group duplicate files by size and content digest.'
+authors = [{ name = 'Marek Kowalski' }]
+requires-python = '>=3.10'
+
+[project.scripts]
+dedupe = 'src.dedupe:main'
